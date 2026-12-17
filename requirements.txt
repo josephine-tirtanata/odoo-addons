@@ -1,0 +1,4 @@
+openpyxl
+ofxparse
+qifparse
+xlsxwriter
